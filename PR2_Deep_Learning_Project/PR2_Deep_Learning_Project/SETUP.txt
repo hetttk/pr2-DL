@@ -1,0 +1,22 @@
+PROJECT SETUP
+
+1. Extract the project folder.
+2. Open a terminal inside the project folder.
+3. Create a virtual environment:
+   python -m venv .venv
+4. Activate it on Windows:
+   .venv\Scripts\activate
+5. Install dependencies:
+   python -m pip install --upgrade pip
+   pip install -r requirements.txt
+6. Open CV_PR3.ipynb in VS Code or Jupyter.
+7. Add real photos to data/images.
+8. Run notebook cells in order.
+9. Run webcam tests locally and record your actual FPS.
+10. Check plots/ and results/ before submission.
+
+Important:
+- Do not install opencv-python and opencv-contrib-python together.
+- The notebook downloads model weights when network access is available.
+- Webcam functions require local camera access.
+- Run all cells after restarting the kernel before submission.
