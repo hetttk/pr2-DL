@@ -1,0 +1,6 @@
+Technique,Type,What it detects or does,Lighting robustness,Approx. FPS,Best use case
+Morphological operations,Classical,Cleans small noise and fills small gaps in binary masks,Depends on thresholding and image quality,Not benchmarked separately,Mask cleaning before later processing
+Bitwise operations,Classical,Combines masks and selects regions of interest,Depends on the quality of the masks,Not benchmarked separately,ROI extraction and image compositing
+Histograms and adjustment,Classical,Shows pixel intensity distribution and changes brightness or contrast,Helps inspect lighting but does not itself detect objects,Not benchmarked separately,Image quality analysis
+YuNet,Deep Learning,Detects faces and returns facial landmarks,"Can be affected by poor light, blur and occlusion",Use measured benchmark,Face detection and face-region privacy blur
+YOLOv8n,Deep Learning,Detects objects from the COCO classes,"Can be affected by small objects, blur and unusual viewpoints",Use measured benchmark,General object detection
